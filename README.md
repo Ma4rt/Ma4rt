@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,discord&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,tailwind,html,css,flask,django,git,github,vscode,discord&perline=13&theme=dark" />
 
 </div>
 
@@ -49,12 +49,19 @@
 
 ### 🚀 Projetos em destaque
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [DailyToolsHub](https://github.com/Ma4rt/DailyToolsHub) | Hub de ferramentas úteis para o dia a dia | HTML · CSS · JS |
-| [lista-de-tarefas-version-2](https://github.com/Ma4rt/lista-de-tarefas-version-2) | Lista de tarefas com interface web | JavaScript |
-| [BotMusica-discord](https://github.com/Ma4rt/BotMusica-discord) | Bot que toca música no Discord | Python |
-| [Curso-de-Py](https://github.com/Ma4rt/Curso-de-Py) | Exercícios e anotações do meu curso de Python | Python · Jupyter |
+| Projeto | Descrição | Stack | Demo |
+|---|---|---|---|
+| [DailyToolsHub](https://github.com/Ma4rt/DailyToolsHub) | Conversor de arquivos e vídeos, downloads e consultas (CEP, CNPJ, QR Code) | React · TypeScript · Flask · Django | 🚧 |
+| [lista-de-tarefas-version-2](https://github.com/Ma4rt/lista-de-tarefas-version-2) | Tarefas com login, calendário mensal, notificações e tema escuro | HTML · CSS · JavaScript | [▶️ Abrir](https://lista-de-tarefas-version-2.vercel.app) |
+| [BotMusica-discord](https://github.com/Ma4rt/BotMusica-discord) | Bot que toca música do YouTube no canal de voz | Python · discord.py | — |
+| [Curso-de-Py](https://github.com/Ma4rt/Curso-de-Py) | Exercícios e anotações do meu curso de Python | Python · Jupyter | [▶️ Colab](https://colab.research.google.com/github/Ma4rt/Curso-de-Py/blob/main/untitled0.ipynb) |
+
+---
+
+### 📫 Contato
+
+<a href="https://www.linkedin.com/in/rafaelmartinelli-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/Ma4rt"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 ---
 
