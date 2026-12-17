@@ -51,7 +51,7 @@
 
 | Projeto | Descrição | Stack | Demo |
 |---|---|---|---|
-| [DailyToolsHub](https://github.com/Ma4rt/DailyToolsHub) | Conversor de arquivos e vídeos, downloads e consultas (CEP, CNPJ, QR Code) | React · TypeScript · Flask · Django | 🚧 |
+| [DailyToolsHub](https://github.com/Ma4rt/DailyToolsHub) | Conversor de arquivos e vídeos, downloads e consultas (CEP, CNPJ, QR Code) | React · TypeScript · Flask · Django | [▶️ Abrir](https://dailytoolshub-site.onrender.com) |
 | [lista-de-tarefas-version-2](https://github.com/Ma4rt/lista-de-tarefas-version-2) | Tarefas com login, calendário mensal, notificações e tema escuro | HTML · CSS · JavaScript | [▶️ Abrir](https://lista-de-tarefas-version-2.vercel.app) |
 | [BotMusica-discord](https://github.com/Ma4rt/BotMusica-discord) | Bot que toca música do YouTube no canal de voz | Python · discord.py | — |
 | [Curso-de-Py](https://github.com/Ma4rt/Curso-de-Py) | Exercícios e anotações do meu curso de Python | Python · Jupyter | [▶️ Colab](https://colab.research.google.com/github/Ma4rt/Curso-de-Py/blob/main/untitled0.ipynb) |
